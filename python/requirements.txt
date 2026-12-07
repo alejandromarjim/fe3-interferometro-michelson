@@ -1,0 +1,7 @@
+# Librerias de Python para esta practica / Python libraries for this experiment
+# Instalar / install (desde la carpeta python/ / from the python/ folder):
+#     pip install -r requirements.txt
+numpy>=1.22
+matplotlib>=3.5
+opencv-python>=4.5
+jupyter

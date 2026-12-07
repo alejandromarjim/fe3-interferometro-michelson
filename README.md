@@ -6,17 +6,21 @@ Programas para ver en directo la cámara del interferómetro, medir la intensida
 
 Para analizar los vídeos también se usa Fiji (ImageJ): https://imagej.net/software/fiji/downloads
 
+**Carpetas:** elija la de MATLAB o la de Python; las dos hacen lo mismo.
+- `matlab/`: los programas de MATLAB.
+- `python/`: los mismos programas en Python, como archivos `.py` y como cuadernos de Jupyter `.ipynb`, y `requirements.txt` con las librerías.
+
 **Descargar:** botón verde «Code» → «Download ZIP» y descomprima la carpeta.
 
-## Opción 1: MATLAB
+## Opción 1: MATLAB (carpeta `matlab/`)
 
 | Archivo | Para qué |
 |---|---|
-| `control_camera_fast.m` | Interfaz con la imagen en vivo, la intensidad en un punto, grabación de vídeo y captura de series de imágenes. Ejecútela escribiendo `control_camera_fast`. |
+| `matlab/control_camera_fast.m` | Interfaz con la imagen en vivo, la intensidad en un punto, grabación de vídeo y captura de series de imágenes. Ejecútela desde la carpeta `matlab` escribiendo `control_camera_fast`. |
 
 **Necesita:** MATLAB con *Image Acquisition Toolbox* e *Image Processing Toolbox*, y el paquete de soporte para cámaras genéricas (adaptador `winvideo`): *Home → Add-Ons → Get Hardware Support Packages*, buscar «OS Generic Video Interface». El programa abre la cámara número 2 (`id = 2`, línea 5); con `imaqhwinfo('winvideo')` se ven las disponibles.
 
-## Opción 2: Python (sin MATLAB)
+## Opción 2: Python (carpeta `python/`, sin MATLAB)
 
 | Archivo | Para qué |
 |---|---|
@@ -45,17 +49,21 @@ Programs to view the interferometer camera live, measure the intensity at a poin
 
 Fiji (ImageJ) is also used to analyse the videos: https://imagej.net/software/fiji/downloads
 
+**Folders:** choose the MATLAB one or the Python one; both do the same.
+- `matlab/`: the MATLAB programs.
+- `python/`: the same programs in Python, as `.py` files and as Jupyter notebooks `.ipynb`, and `requirements.txt` with the libraries.
+
 **Download:** green “Code” button → “Download ZIP” and unzip the folder.
 
-## Option 1: MATLAB
+## Option 1: MATLAB (`matlab/` folder)
 
 | File | Purpose |
 |---|---|
-| `control_camera_fast.m` | Interface with the live image, the intensity at a point, video recording and capture of image series. Run it by typing `control_camera_fast`. |
+| `matlab/control_camera_fast.m` | Interface with the live image, the intensity at a point, video recording and capture of image series. Run it from the `matlab` folder by typing `control_camera_fast`. |
 
 **Requires:** MATLAB with the *Image Acquisition Toolbox* and the *Image Processing Toolbox*, and the support package for generic cameras (`winvideo` adaptor): *Home → Add-Ons → Get Hardware Support Packages*, search for “OS Generic Video Interface”. The program opens camera number 2 (`id = 2`, line 5); `imaqhwinfo('winvideo')` lists the available cameras. Its interface is in Spanish.
 
-## Option 2: Python (without MATLAB)
+## Option 2: Python (`python/` folder, without MATLAB)
 
 | File | Purpose |
 |---|---|
